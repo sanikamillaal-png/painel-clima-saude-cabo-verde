@@ -1,0 +1,32 @@
+# ===== Chaves e credenciais — NUNCA ENVIAR =====
+.Renviron
+.Renviron.sh
+*.Renviron
+!.Renviron.example
+
+# ===== Dados gerados pelo painel =====
+registro_cabo_verde.csv
+el_nino_log.csv
+el_nino_readings*.rds
+sargaco_registro*.csv
+dados_sargaco/*
+!dados_sargaco/LEIA-ME.md
+cache_climatologia/
+cache_climatologia.zip
+*.nc
+*.rds
+*.csv
+
+# Versões antigas
+dados_mortos/
+
+# ===== Arquivos do R/RStudio/Python =====
+.Rproj.user/
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+rsconnect/
+__pycache__/
+logs/
+*.log
